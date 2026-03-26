@@ -1,13 +1,26 @@
-variable "cidr_block" {
-  description = "List of CIDR blocks with their corresponding Name tags for VPC and subnets"
-  type = list(object({
-    cidr_block = string
-    name       = string
-  }))
-}
-
-variable "environment" {
-  description = "deployment environment"
-  default = "development"
+variable "vpc_cidr_block" {
   type = string
 }
+
+variable "subnet_cidr_block" {
+  type = string
+}
+
+variable "avail_zone" {
+  type = string
+}
+
+variable "env_prefix" {
+  type = string
+}
+variable "my_ip" {
+  type = string
+}
+variable "instance_type" {
+  type = string
+}
+
+variable "public_key_location" {
+  type = string
+}
+
